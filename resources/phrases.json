@@ -1,0 +1,27 @@
+
+{
+  "general": [
+    "You are a learning machine!",
+    "One task at a time, one win at a time.",
+    "The library is your palace.",
+    "Pens up, focus on!",
+    "Success is a series of small wins.",
+    "Greenhill Academy is rooting for you.",
+    "S.3 Green represents!",
+    "Your potential is endless.",
+    "Make today your masterpiece.",
+    "Focus is your superpower."
+  ],
+  "notifications": {
+    "reminder": "Study Buddy: Time for {subject} - 30 mins to focus!",
+    "streak": "Don't let that {count} day streak slip away!",
+    "win": "Task Complete! You earned {xp} XP. Keep going!",
+    "morning": "Good morning scholar! Here is your focus for today."
+  },
+  "tips": [
+    "Try a 5-minute stretch between Pomodoros.",
+    "Drinking water improves brain function.",
+    "Review your notes within 24 hours of class.",
+    "Explaining a concept to a friend helps you master it."
+  ]
+}

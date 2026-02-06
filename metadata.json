@@ -1,0 +1,8 @@
+
+{
+  "name": "Study Buddy",
+  "description": "A high-fidelity study companion for secondary school learners featuring task management, gamification, and a personalized motivational experience. Created for S.3 Green students at Greenhill Academy.",
+  "requestFramePermissions": [
+    "notifications"
+  ]
+}
